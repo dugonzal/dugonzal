@@ -1,6 +1,6 @@
 # Duvan M. González Escobar
 
-Ingeniero de software. Redes de operadores en producción 24/7. Santander · Remoto.
+Ingeniero de software. Redes de operadores en producción 24/7. Bilbao · Remoto.
 
 ## Stack
 
